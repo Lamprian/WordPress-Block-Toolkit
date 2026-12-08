@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wbt/comparison",
+  "version": "1.0.0",
+  "title": "Before & After Image",
+  "category": "wbt",
+  "icon": "images-alt2",
+  "description": "Before & After Image for the native WordPress editor.",
+  "textdomain": "wordpress-block-toolkit",
+  "attributes": {
+    "before": {
+      "type": "string",
+      "default": ""
+    },
+    "after": {
+      "type": "string",
+      "default": ""
+    },
+    "beforeAlt": {
+      "type": "string",
+      "default": "Before"
+    },
+    "afterAlt": {
+      "type": "string",
+      "default": "After"
+    },
+    "position": {
+      "type": "number",
+      "default": 50
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  },
+  "editorScript": "wbt-editor",
+  "style": "wbt-style",
+  "viewScript": "wbt-view"
+}

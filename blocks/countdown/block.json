@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wbt/countdown",
+  "version": "1.0.0",
+  "title": "Countdown Timer",
+  "category": "wbt",
+  "icon": "clock",
+  "description": "Countdown Timer for the native WordPress editor.",
+  "textdomain": "wordpress-block-toolkit",
+  "attributes": {
+    "target": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": "Event starts in"
+    },
+    "expired": {
+      "type": "string",
+      "default": "The event has started."
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  },
+  "editorScript": "wbt-editor",
+  "style": "wbt-style",
+  "viewScript": "wbt-view"
+}

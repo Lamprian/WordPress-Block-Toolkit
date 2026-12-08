@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wbt/notice",
+  "version": "1.0.0",
+  "title": "Notice Box",
+  "category": "wbt",
+  "icon": "warning",
+  "description": "Notice Box for the native WordPress editor.",
+  "textdomain": "wordpress-block-toolkit",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Important notice"
+    },
+    "body": {
+      "type": "string",
+      "default": "Write your announcement here."
+    },
+    "tone": {
+      "type": "string",
+      "default": "info"
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  },
+  "editorScript": "wbt-editor",
+  "style": "wbt-style"
+}

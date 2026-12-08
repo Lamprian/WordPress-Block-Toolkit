@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wbt/info-box",
+  "version": "1.0.0",
+  "title": "Advanced Info Box",
+  "category": "wbt",
+  "icon": "info",
+  "description": "Advanced Info Box for the native WordPress editor.",
+  "textdomain": "wordpress-block-toolkit",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Your heading"
+    },
+    "body": {
+      "type": "string",
+      "default": "Add a short description."
+    },
+    "symbol": {
+      "type": "string",
+      "default": "★"
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "linkText": {
+      "type": "string",
+      "default": "Learn more"
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  },
+  "editorScript": "wbt-editor",
+  "style": "wbt-style"
+}

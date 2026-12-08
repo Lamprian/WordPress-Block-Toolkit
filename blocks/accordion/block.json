@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wbt/accordion",
+  "version": "1.0.0",
+  "title": "Accordion & FAQ",
+  "category": "wbt",
+  "icon": "list-view",
+  "description": "Accordion & FAQ for the native WordPress editor.",
+  "textdomain": "wordpress-block-toolkit",
+  "attributes": {
+    "items": {
+      "type": "array",
+      "default": [
+        {
+          "title": "Question 1",
+          "body": "Answer 1"
+        },
+        {
+          "title": "Question 2",
+          "body": "Answer 2"
+        }
+      ]
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  },
+  "editorScript": "wbt-editor",
+  "style": "wbt-style"
+}
